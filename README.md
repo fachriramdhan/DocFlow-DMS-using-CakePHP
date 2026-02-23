@@ -87,9 +87,9 @@ Buka http://localhost:8888/phpMyAdmin/ lalu:
 
 1. Klik **New** → masukkan nama: `dms_db` → collation: `utf8mb4_unicode_ci` → **Create**
 2. Tab **User accounts** → **Add user account**:
-    - Username: `dms_user`
+    - Username: `root`
     - Host: `localhost`
-    - Password: `dms_password_2026`
+    - Password: `root`
     - ✅ Grant all privileges on database `dms_db`
 
 ### Step 4: Install CakePHP Project
@@ -117,8 +117,8 @@ Edit `config/app_local.php`:
     'default' => [
         'host' => '127.0.0.1',
         'port' => '3306',
-        'username' => 'dms_user',
-        'password' => 'dms_password_2026',
+        'username' => 'root',
+        'password' => 'root',
         'database' => 'dms_db',
     ],
 ],
@@ -462,7 +462,7 @@ Ide fitur tambahan yang bisa diimplementasi:
 
 ## 📄 License
 
-MIT License — bebas digunakan untuk keperluan komersial maupun personal.
+MIT License - izin dulu ya
 
 ---
 
